@@ -13,7 +13,7 @@ dateVisible: 2027-06-20 09:00:00
 date_text: 21 de Febrero, 7 de Marzo, 11 de Abril, 16 de Mayo, 6 y 20 de Junio 2027
 date_imparticion: 21-02-2027, 07-03-2027, 11-04-2027, 16-05-2027, 06-06-2027, 20-06-2027
 horario: Domingos de 09h a 18h (6 seminarios)
-localizacion: C/ Tamarindo 13, C.C. El Zoco, Parque Coímbra, Móstoles (Madrid)
+localizacion: C/ Castellón de la Plana 26, Arroyomolinos (Madrid)
 author: Salud-Zen
 image: img/eventos/270221Acupuntura_web.jpg
 image_prop: img/eventos/270221Acupuntura_prop.jpg
@@ -76,7 +76,9 @@ link: https://www.salud-zen.com/reservacurso.html
 <h3>Lugar de celebración</h3>
 
 <ul style="list-style: none;">
-    <li><i class="fa fa-map-marker"></i> C/ Tamarindo 13, C.C. El Zoco, Parque Coímbra, Móstoles (Madrid)</li>
+    <li>Escuela Holística de Salud Natural - Salud-Zen</li>
+    <li><i class="fa fa-map-marker"></i> <a href="https://maps.app.goo.gl/gMwEuB7kTXvymxBz9" style="font-size: inherit;">C/ Castellón de la Plana 26, Arroyomolinos</a></li>
+    <li><i class="fa fa-phone"></i> <a href="tel:+34646171301" style="font-size: inherit;">646 17 13 01</a></li>
 </ul>
 
 <br>
