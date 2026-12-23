@@ -14,3 +14,5 @@ linkfacebook: https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.sal
 Txiki recuerda la jornada celebrada en Madrid, las preguntas compartidas con Giulliana y el baño de gong con María. Agradece la participación y anuncia el siguiente encuentro en BioCultura.
 
 [Ver la publicación original en Instagram](https://www.instagram.com/txikisoto_saludintegrativa/reel/Df0S4WkBgx1/)
+
+[Ver también el resumen compartido en Facebook el 22 de noviembre de 2026](https://www.facebook.com/reel/4477567109170173)
